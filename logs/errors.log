@@ -1,0 +1,3 @@
+[2026-12-22 17:06:09] Файл: C:\Users\Иван\Downloads\order_analysis\data\broken_file.csv | Ошибка: ValueError: Отсутствуют обязательные колонки: {'status', 'total_amount'}
+[2026-12-22 17:06:09] Файл: C:\Users\Иван\Downloads\order_analysis\reports\summary_report.csv | Ошибка: PermissionError: [Errno 13] Permission denied: 'C:\\Users\\Иван\\Downloads\\order_analysis\\reports\\summary_report.csv'
+[2026-12-22 17:06:44] Файл: C:\Users\Иван\Downloads\order_analysis\data\broken_file.csv | Ошибка: ValueError: Отсутствуют обязательные колонки: {'status', 'total_amount'}

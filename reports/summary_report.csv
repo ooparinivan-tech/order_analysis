@@ -1,0 +1,3 @@
+file_name,total_revenue,average_check,order_count
+order_10000.csv,719368.99,495.77,1451
+order_100000.csv,7094643.25,505.57,14033
